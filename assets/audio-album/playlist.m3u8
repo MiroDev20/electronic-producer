@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:12,DFR - Phase Drift
+audio/01-dfr-phase-drift.mp3
+#EXTINF:12,DFR - Afterimage
+audio/02-dfr-afterimage.mp3
+#EXTINF:12,DFR - Soft Signal
+audio/03-dfr-soft-signal.mp3
+#EXTINF:11,DFR - Night Frequency
+audio/04-dfr-night-frequency.mp3
+#EXTINF:13,DFR - Studio Transmissions
+audio/05-dfr-studio-transmissions.mp3
+#EXTINF:14,DFR - Blue Hour
+audio/06-dfr-blue-hour.mp3

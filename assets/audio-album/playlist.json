@@ -1,0 +1,42 @@
+{
+  "title": "DFR — Audio Demos",
+  "artist": "DFR",
+  "tracks": [
+    {
+      "track": 1,
+      "title": "Phase Drift",
+      "src": "audio/01-dfr-phase-drift.mp3",
+      "durationSeconds": 11.55
+    },
+    {
+      "track": 2,
+      "title": "Afterimage",
+      "src": "audio/02-dfr-afterimage.mp3",
+      "durationSeconds": 11.83
+    },
+    {
+      "track": 3,
+      "title": "Soft Signal",
+      "src": "audio/03-dfr-soft-signal.mp3",
+      "durationSeconds": 12.23
+    },
+    {
+      "track": 4,
+      "title": "Night Frequency",
+      "src": "audio/04-dfr-night-frequency.mp3",
+      "durationSeconds": 10.87
+    },
+    {
+      "track": 5,
+      "title": "Studio Transmissions",
+      "src": "audio/05-dfr-studio-transmissions.mp3",
+      "durationSeconds": 12.85
+    },
+    {
+      "track": 6,
+      "title": "Blue Hour",
+      "src": "audio/06-dfr-blue-hour.mp3",
+      "durationSeconds": 14.05
+    }
+  ]
+}

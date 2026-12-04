@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Explore electronic music, releases and live sessions from DFR, a producer from Bogotá.">
+<meta property="og:title" content="DFR — Daniel Ferrer">
+<meta property="og:description" content="Electronic music from Bogotá. Releases, live sessions and booking in one place.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/dfr-link-in-bio-og.jpg">
+<meta name="theme-color" content="#10121c">
+<title>DFR — Daniel Ferrer</title>
+<link rel="icon" href="assets/dfr-favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<script src="content.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="mast"><img src="assets/dfr-wordmark.svg" width="52" height="24" alt="DFR"><span>Electronic music</span></header>
+<main id="main">
+<section class="profile" aria-labelledby="artist-name">
+<img class="profile__cover" id="audio-art" src="assets/dfr-profile-cover.webp" width="960" height="560" alt="">
+<div class="identity">
+<p class="identity__role">Electronic producer &amp; DJ</p>
+<div class="identity__heading">
+<h1 id="artist-name">Daniel Ferrer</h1>
+<img class="avatar" src="assets/daniel-ferrer-portrait.webp" width="64" height="64" alt="Portrait of Daniel Ferrer">
+</div>
+<p class="identity__location">Bogotá, CO</p>
+<p class="bio" id="artist-bio"></p>
+<a class="primary" href="#featured-release">Listen to my latest release <span aria-hidden="true">↗</span></a>
+</div>
+<div class="audio-player" role="region" aria-label="Audio player">
+<img class="audio-player__art" id="audio-thumbnail" src="assets/dfr-profile-cover.webp" width="96" height="96" alt="">
+<div class="audio-player__body">
+<div class="audio-player__toolbar">
+<div class="audio-player__track" aria-live="polite">
+<p class="audio-player__selected" id="audio-selected"></p>
+<p class="audio-player__count" id="audio-count"></p>
+</div>
+<div class="audio-player__navigation" aria-label="Track navigation">
+<button class="audio-player__button" id="audio-previous" type="button" aria-label="Previous track">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 5v14M19 5 8 12l11 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+<button class="audio-player__button audio-player__button--play" id="audio-play" type="button" aria-label="Play">
+<svg class="audio-player__play-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M7 4v16l13-8z" fill="currentColor"></path></svg>
+<svg class="audio-player__pause-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" hidden><path d="M6 4h4v16H6zm8 0h4v16h-4z" fill="currentColor"></path></svg>
+</button>
+<button class="audio-player__button" id="audio-next" type="button" aria-label="Next track">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M19 5v14M5 5l11 7-11 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+</div>
+</div>
+<div class="audio-player__timeline">
+<span class="audio-player__time" id="audio-time" aria-hidden="true">0:00</span>
+<input class="audio-player__progress" id="audio-progress" type="range" min="0" max="0" value="0" step="0.1" aria-label="Track progress" aria-valuetext="0:00" disabled>
+</div>
+<p class="audio-player__error" id="audio-error" role="status"></p>
+</div>
+<audio id="audio-player" preload="none"></audio>
+</div>
+</section>
+<nav aria-labelledby="links-heading">
+<h2 id="links-heading">Find DFR</h2>
+<ul class="links" id="links"></ul>
+</nav>
+<section aria-labelledby="releases-heading">
+<h2 id="releases-heading">Releases</h2>
+<div id="releases"></div>
+</section>
+<section aria-labelledby="sessions-heading">
+<h2 id="sessions-heading">Live sessions</h2>
+<div class="sessions" id="sessions"></div>
+</section>
+<section aria-labelledby="booking-heading" class="booking">
+<h2 id="booking-heading">Booking &amp;<br> collaborations</h2>
+<p>For live bookings, studio collaborations and music projects.</p>
+<p id="booking-note" class="status">Messages are not sent. Please do not enter personal information.</p>
+<form aria-describedby="booking-note">
+<label>Name <input name="name" required maxlength="100" placeholder="Your name"></label>
+<label>Email <input name="email" type="email" required maxlength="254" placeholder="you@example.com"></label>
+<label>Proposal type <select name="type" required><option value="">Select a proposal type</option><option>Live booking</option><option>Collaboration</option><option>Other project</option></select></label>
+<label>Message <textarea name="message" required rows="4" maxlength="1500" placeholder="A short description of the project"></textarea></label>
+<button class="primary" type="submit" id="booking-submit">Check form <span aria-hidden="true">↗</span></button>
+<p id="booking-result" role="status"></p>
+</form>
+</section>
+</main>
+<footer><img src="assets/dfr-wordmark.svg" width="44" height="20" alt="DFR"><p>Fictional artist and releases · Portfolio demonstration</p></footer>
+</div>
+</body>
+</html>
