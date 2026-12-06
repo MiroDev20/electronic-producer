@@ -280,11 +280,10 @@ if (bookingEndpoint) {
   submit.textContent = 'Send proposal ↗';
 }
 form.addEventListener('submit', async (event) => {
-  event.preventDefault();
   if (!bookingEndpoint) {
-    result.textContent = 'Validation passed. Your message was not sent.';
     return;
   }
+  event.preventDefault();
   submit.disabled = true;
   result.textContent = 'Sending your proposal…';
   try {

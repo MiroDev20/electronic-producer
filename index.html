@@ -79,18 +79,20 @@
 <section aria-labelledby="booking-heading" class="booking">
 <h2 id="booking-heading">Booking &amp;<br> collaborations</h2>
 <p>For live bookings, studio collaborations and music projects.</p>
-<p id="booking-note" class="status">Messages are not sent. Please do not enter personal information.</p>
-<form aria-describedby="booking-note">
+<p id="booking-note" class="status">This is a fictional demo. FormSubmit sends messages to the site creator and retains them for 30 days. Please do not share sensitive information.</p>
+<form id="booking-form" action="https://formsubmit.co/mirodev20@gmail.com" method="post" aria-describedby="booking-note">
+<input type="hidden" name="_subject" value="[DFR] Booking or collaboration">
 <label>Name <input name="name" required maxlength="100" placeholder="Your name"></label>
 <label>Email <input name="email" type="email" required maxlength="254" placeholder="you@example.com"></label>
 <label>Proposal type <select name="type" required><option value="">Select a proposal type</option><option>Live booking</option><option>Collaboration</option><option>Other project</option></select></label>
 <label>Message <textarea name="message" required rows="4" maxlength="1500" placeholder="A short description of the project"></textarea></label>
-<button class="primary" type="submit" id="booking-submit">Check form <span aria-hidden="true">↗</span></button>
+<button class="primary" type="submit" id="booking-submit">Send proposal <span aria-hidden="true">↗</span></button>
 <p id="booking-result" role="status"></p>
 </form>
 </section>
 </main>
 <footer><img src="assets/dfr-wordmark.svg" width="44" height="20" alt="DFR"><p>Fictional artist and releases · Portfolio demonstration</p></footer>
 </div>
+<script src="thank-you-redirect.js" defer></script>
 </body>
 </html>
